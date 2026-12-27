@@ -12,10 +12,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from schema_gate import load_schema_connection, main
+from schema_gate import main
+
 from sql_rewrite_scorecard.mysql_ddl import MySQLSchema, load_mysql_schema
 from sql_rewrite_scorecard.nullability import column_collation, load_schema_catalog, notnull_flag
-
 
 MYSQL_DUMP = r"""
 -- MySQL dump 10.13

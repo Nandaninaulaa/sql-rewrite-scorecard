@@ -131,7 +131,6 @@ class MySQLTable:
 class MySQLSchema:
     def __init__(self) -> None:
         self.tables: dict[tuple[str | None, str], MySQLTable] = {}
-        self.ambiguous: set[str] = set()
 
     def _find(self, schema: str | None, name: str) -> MySQLTable | None:
         matching = [table for table in self.tables.values() if table.name.lower() == name.lower()
